@@ -14,9 +14,7 @@ public:
                 continue;
             }
             if(st.top().second <(k-1)){
-                pair<char,int> p = st.top();
-                st.pop();
-                st.push({p.first,p.second+1});
+                st.top().second++;
                 continue;
             }
             st.pop();
@@ -32,3 +30,7 @@ public:
         return res;
     }
 };
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
